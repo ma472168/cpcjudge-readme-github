@@ -1,0 +1,6 @@
+# Códigos de los problemas que TÚ subiste, uno por línea.
+# El código es el final de la URL: cpcjudge.com/problem/CODIGO
+# Las líneas que empiezan con # se ignoran. Si no has subido ninguno, déjalo así.
+#
+# ejemplo1
+# ejemplo2
