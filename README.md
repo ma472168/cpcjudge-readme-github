@@ -9,7 +9,7 @@ Muestra tus puntos, envíos, lenguajes, categorías y problemas en tu perfil de 
 
 ## Así se ve
 
-![Ejemplo de tarjeta](./ejemplo/cpc-card.svg)
+![Ejemplo de tarjeta](./ejemplo/c7983c25-d965-4d7c-a8ba-e52ce031f3d2.png)
 
 ## Qué necesitas
 
